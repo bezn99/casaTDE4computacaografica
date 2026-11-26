@@ -1,0 +1,3 @@
+OpenGL Vendor: ATI Technologies Inc.
+OpenGL Renderer: AMD Radeon(TM) Graphics
+OpenGL Version: 4.6.0 Compatibility Profile Context 26.11.2.261112
